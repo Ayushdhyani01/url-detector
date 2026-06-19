@@ -1,0 +1,61 @@
+/* Custom Cybersecurity theme variables matching the React implementation */
+:root {
+    --bg-slate-950: #020617;
+    --bg-slate-900: #0f172a;
+    --bg-slate-800: #1e293b;
+    --border-slate-800: #1e293b;
+    --border-slate-700: #334155;
+    
+    --text-emerald-400: #34d399;
+    --text-amber-500: #f59e0b;
+    --text-red-500: #ef4444;
+    
+    --glow-emerald: 0 0 15px rgba(52, 211, 153, 0.2);
+    --glow-amber: 0 0 15px rgba(245, 158, 11, 0.2);
+    --glow-red: 0 0 15px rgba(239, 68, 68, 0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseBorder {
+    0%, 100% { border-color: rgba(239, 68, 68, 0.4); }
+    50% { border-color: rgba(239, 68, 68, 0.9); }
+}
+
+.animate-pulse-red {
+    animation: pulseBorder 2s infinite ease-in-out;
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+}
+
+/* Custom interactive radial graphs */
+.progress-ring-circle {
+    transition: stroke-dashoffset 0.8s ease-in-out;
+    transform: rotate(-90deg);
+    transform-origin: 50% 50%;
+}

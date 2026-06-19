@@ -1,0 +1,6 @@
+{
+  "name": "Nexra Deep URL Analyzer",
+  "description": "A cybersecurity internship prototype for deep heuristic screening, Base24 obfuscation analysis, and recursive risk scoring of suspicious URLs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
